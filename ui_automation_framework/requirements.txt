@@ -1,0 +1,34 @@
+# UI Automation Framework Requirements
+
+# Selenium WebDriver
+selenium==4.15.2
+
+# WebDriver Manager for automatic driver management
+webdriver-manager==4.0.1
+
+# Test framework - pytest
+pytest==7.4.3
+pytest-html==4.1.1
+pytest-xdist==3.3.1  # For parallel test execution
+pytest-rerunfailures==12.0  # For test retry functionality
+pytest-cov==4.1.0  # For coverage reporting
+pytest-mock==3.12.0  # For mocking support
+pytest-asyncio==0.21.1  # For async test support
+
+# Data handling
+PyYAML==6.0.1
+openpyxl==3.1.2
+
+# Parallel execution
+concurrent-futures==3.1.1
+
+# Utilities
+python-dotenv==1.0.0
+
+# Development dependencies
+flake8==6.1.0
+black==23.11.0
+mypy==1.7.1
+
+# Reporting
+allure-pytest==2.13.2

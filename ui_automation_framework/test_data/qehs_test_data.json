@@ -1,0 +1,37 @@
+{
+  "qehs_login_valid": {
+    "email": "Test@gmail.com",
+    "password": "Welcome@123",
+    "expected_result": "success"
+  },
+  "qehs_login_invalid_email": {
+    "email": "invalid@email.com", 
+    "password": "wrongpassword",
+    "expected_result": "failure"
+  },
+  "qehs_login_empty_email": {
+    "email": "",
+    "password": "testpassword123",
+    "expected_result": "failure"
+  },
+  "qehs_login_empty_password": {
+    "email": "test@example.com",
+    "password": "",
+    "expected_result": "failure"
+  },
+  "qehs_login_empty_fields": {
+    "email": "",
+    "password": "",
+    "expected_result": "failure"
+  },
+  "qehs_login_invalid_email_format": {
+    "email": "notanemail",
+    "password": "testpassword123",
+    "expected_result": "failure"
+  },
+  "qehs_login_sql_injection": {
+    "email": "admin'--",
+    "password": "password",
+    "expected_result": "failure"
+  }
+}

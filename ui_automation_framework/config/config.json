@@ -1,0 +1,35 @@
+{
+  "browser": {
+    "default": "chrome",
+    "headless": false,
+    "window_size": "1920,1080",
+    "page_load_timeout": 30,
+    "implicit_wait": 10
+  },
+  "test_execution": {
+    "parallel_threads": 4,
+    "retry_count": 2,
+    "screenshot_on_failure": true
+  },
+  "urls": {
+    "base_url": "https://www.saucedemo.com",
+    "login_url": "https://www.saucedemo.com/",
+    "inventory_url": "https://www.saucedemo.com/inventory.html"
+  },
+  "timeouts": {
+    "explicit_wait": 10,
+    "element_wait": 5,
+    "page_load": 30
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "file_path": "logs/automation.log"
+  },
+  "directories": {
+    "screenshots": "screenshots",
+    "reports": "reports",
+    "test_data": "test_data",
+    "logs": "logs"
+  }
+}
